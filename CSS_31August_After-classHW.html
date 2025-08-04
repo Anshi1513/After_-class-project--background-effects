@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>After-class Project</title>
+
+    <style>
+        body {
+            margin: 4px;
+            padding: 4px;
+            height: 50vh;
+            background-color: rgb(59, 72, 59);
+            background-image: url(https://www.w3schools.com/w3images/forest.jpg);
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center right;
+
+            animation: backgroundAnimation 2s infinite alternate;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: rgb(199, 197, 210);
+            font-family: Arial, sans-serif;
+            text-align: center;
+
+        }
+
+        @keyframes backgroundAnimation {
+            0% {
+                background-position: top right;
+            }
+
+
+            10% {
+                background-position: center right;
+            }
+
+            20% {
+                background-position: bottom right;
+            }
+
+            30% {
+                background-position: center bottom;
+            }
+
+            40% {
+                background-position: bottom left;
+
+            }
+
+            50% {
+                background-position: center left;
+            }
+
+            60% {
+                background-position: top left;
+            }
+
+            70% {
+                background-position: top center;
+            }
+
+
+
+            80% {
+                background-position: center;
+            }
+        }
+
+        .content {
+            background-color: rgba(94, 164, 99, 0.5);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(18, 49, 1, 0.5);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.2rem;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="content">
+
+        <h1> Background animations</h1>
+
+        <p> The background move in a weird manner. Don't ask why </p>
+
+    </div>
+
+</body>
+
+</html>
